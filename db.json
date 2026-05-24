@@ -1,0 +1,104 @@
+{
+  "directors": [
+    {
+      "id": 1,
+      "name": "Christopher Nolan",
+      "birthYear": 1970,
+      "nationality": "British-American",
+      "bio": "Known for complex, thought-provoking films with non-linear storytelling. His works often explore existential themes, memory, time perception, and moral dilemmas.",
+      "profileImage": "https://s.yimg.com/ny/api/res/1.2/8Hcs8J.LXh4yYJVqO_eHuA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD02OTk7Y2Y9d2VicA--/https://media.zenfs.com/en/men_s_journal_718/56954492a82235719b2dc94f415c3552", 
+      "movies": [
+        {
+          "id": 101,
+          "title": "Inception",
+          "year": 2010,
+          "rating": 8.8,
+          "description": "A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O."
+        },
+        {
+          "id": 102,
+          "title": "Interstellar",
+          "year": 2014,
+          "rating": 8.6,
+          "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival."
+        },
+        {
+          "id": 103,
+          "title": "The Dark Knight",
+          "year": 2008,
+          "rating": 9.0,
+          "description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice."
+        },
+        {
+          "id": 104,
+          "title": "Oppenheimer",
+          "year": 2023,
+          "rating": 8.5,
+          "description": "The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Greta Gerwig",
+      "birthYear": 1983,
+      "nationality": "American",
+      "bio": "Actress-turned-director known for coming-of-age stories and feminist perspectives. Her films often feature strong female protagonists and authentic emotional journeys.",
+      "profileImage": "https://www.brit.co/media-library/greta-gerwig-narnia-updates.jpg?id=65343995&width=980&quality=50",
+      "movies": [
+        {
+          "id": 201,
+          "title": "Lady Bird",
+          "year": 2017,
+          "rating": 7.4,
+          "description": "A coming-of-age story of a high school senior in Sacramento, California who navigates her strained relationship with her mother and her aspirations for a life on the East Coast."
+        },
+        {
+          "id": 202,
+          "title": "Little Women",
+          "year": 2019,
+          "rating": 7.8,
+          "description": "Jo March reflects back and forth on her life, telling the beloved story of the March sisters - four young women each determined to live life on their own terms."
+        },
+        {
+          "id": 203,
+          "title": "Barbie",
+          "year": 2023,
+          "rating": 7.0,
+          "description": "Barbie and Ken are having the time of their lives in the colorful and seemingly perfect world of Barbie Land. However, when they get a chance to go to the real world, they soon discover the joys and perils of living among humans."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Quentin Tarantino",
+      "birthYear": 1963,
+      "nationality": "American",
+      "bio": "Known for stylized violence, nonlinear stories, and pop culture references. His films are characterized by sharp dialogue, ensemble casts, and homage to exploitation films.",
+      "profileImage": "https://variety.com/wp-content/uploads/2025/08/quentin-tarantino-movie-critic.jpg?w=1000&h=667&crop=1",
+      "movies": [
+        {
+          "id": 301,
+          "title": "Pulp Fiction",
+          "year": 1994,
+          "rating": 8.9,
+          "description": "The lives of two mob hitmen, a boxer, a gangster's wife, and a pair of diner bandits intertwine in four tales of violence and redemption."
+        },
+        {
+          "id": 302,
+          "title": "Kill Bill: Vol. 1",
+          "year": 2003,
+          "rating": 8.2,
+          "description": "After awakening from a four-year coma, a former assassin wreaks vengeance on the team of assassins who betrayed her."
+        },
+        {
+          "id": 303,
+          "title": "Django Unchained",
+          "year": 2012,
+          "rating": 8.4,
+          "description": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner."
+        }
+      ]
+    }
+  ]
+}
